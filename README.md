@@ -1,4 +1,4 @@
-# ** 🚌 BusFlow – Bus Management System**
+# **🚌 BusFlow – Bus Management System**
 
 BusFlow is a web-based Bus Management System developed to simplify and digitize the process of bus searching, seat selection, ticket booking, and booking management.
 
@@ -62,37 +62,37 @@ Git & GitHub	Version Control and Project Hosting
 
 ### **📂 Project Structure**
 
-**Folder** / **File	Description**
-|-|-:|
-|admin| Contains all administrative modules and functionalities.|
-|admin/bookings.php| Manages and displays passenger booking records.|
-|admin/buses.php	|Manages bus information and details.|
-|admin/dashboard.php	|Displays the administrative dashboard and overview.|
-|admin/login.php	|Provides admin login functionality.|
-|admin/logout.php	|Handles admin logout functionality.|
-|admin/routes.php	|Manages bus routes and route information.|
-|admin/users.php	|Manages registered user information.|
-|assets/Stores |frontend design and interactive resources.|
-|assets/css/	|Contains CSS stylesheets for application design.|
-|assets/js/	|Contains JavaScript files for frontend functionality.|
-|database/	|Contains database scripts and migration files.|
-|database/bus_management_system.sql	|Contains the main MySQL database structure and data.|
-|database/seat_selection_migration.sql	|Contains database changes related to seat selection.|
-|includes|	Contains common configuration and reusable layout files.|
-|includes/config.php	|Handles database configuration and connection.|
-|includes/footer.php	|Contains the common footer section.|
-|includes/header.php	|Contains the common header section.|
-|user	|Contains user-side modules and functionalities.|
-|user/book.php	|Handles bus ticket booking.|
-|user/download_ticket.php	|Allows users to download booked tickets.|
-|user/login.php	|Provides user login functionality.|
-|user/logout.php	|Handles user logout functionality.|
-|user/my_bookings.php	|Displays the user’s booking history.|
-|user/register.php	|Allows new users to register.|
-|user/search.php	|Allows users to search for available buses.|
-|user/seat_availability.php	|Displays available and booked seats.|
-|user/ticket.php	|Displays ticket information.|
-|index.php	|Main entry point and homepage of the application.|
+| Folder / File | Description |
+|---|---|
+| **admin/** | Contains all administrative modules and functionalities. |
+| admin/bookings.php | Manages and displays passenger booking records. |
+| admin/buses.php | Manages bus information and details. |
+| admin/dashboard.php | Displays the administrative dashboard and overview. |
+| admin/login.php | Provides admin login functionality. |
+| admin/logout.php | Handles admin logout functionality. |
+| admin/routes.php | Manages bus routes and route information. |
+| admin/users.php | Manages registered user information. |
+| **assets/** | Stores frontend design and interactive resources. |
+| assets/css/ | Contains CSS stylesheets for application design. |
+| assets/js/ | Contains JavaScript files for frontend functionality. |
+| **database/** | Contains database scripts and migration files. |
+| database/bus_management_system.sql | Contains the main MySQL database structure and data. |
+| database/seat_selection_migration.sql | Contains database changes related to seat selection. |
+| **includes/** | Contains common configuration and reusable layout files. |
+| includes/config.php | Handles database configuration and connection. |
+| includes/footer.php | Contains the common footer section. |
+| includes/header.php | Contains the common header section. |
+| **user/** | Contains user-side modules and functionalities. |
+| user/book.php | Handles bus ticket booking. |
+| user/download_ticket.php | Allows users to download booked tickets. |
+| user/login.php | Provides user login functionality. |
+| user/logout.php | Handles user logout functionality. |
+| user/my_bookings.php | Displays the user's booking history. |
+| user/register.php | Allows new users to register. |
+| user/search.php | Allows users to search for available buses. |
+| user/seat_availability.php | Displays available and booked seats. |
+| user/ticket.php | Displays ticket information. |
+| index.php | Main entry point and homepage of the application. |
 
 ---
 
@@ -100,7 +100,7 @@ Git & GitHub	Version Control and Project Hosting
 
 Follow these steps to run BusFlow on your local computer.
 
-# Step 1: Install XAMPP
+**Step 1: Install XAMPP**
 
 Download and install XAMPP on your computer.
 
@@ -109,21 +109,21 @@ Start the following services:
 * Apache
 * MySQL
 
-# Step 2: Clone the Repository
+**Step 2: Clone the Repository**
 
 Open your terminal and execute:
 
 git clone https://github.com/Nami-0512/BusFlow-Bus-Management-System.git
 
-# Step 3: Move Project Folder
+**Step 3: Move Project Folder**
 
 Copy the project folder into the XAMPP htdocs directory.
 
-# Example:
+**Example:**
 
 C:\xampp\htdocs\BusFlow-Bus-Management-System
 
-# Step 4: Create Database
+**Step 4: Create Database**
 
 1. Open your browser.
 2. Visit http://localhost/phpmyadmin
@@ -132,7 +132,7 @@ C:\xampp\htdocs\BusFlow-Bus-Management-System
 5. Import bus_management_system.sql from the database folder.
 6. If required, run seat_selection_migration.sql after importing the main database.
 
-# Step 5: Configure Database Connection
+**Step 5: Configure Database Connection**
 
 Open:
 
@@ -147,9 +147,9 @@ $username = "root";
 $password = "";
 $database = "bus_management_system";
 
- ## * Note: Use the actual database name and connection settings defined in your project.
+**Note: Use the actual database name and connection settings defined in your project.**
 
-# Step 6: Run the Application
+**Step 6: Run the Application**
 
 Open your browser and visit:
 
@@ -164,6 +164,7 @@ The BusFlow application should now be accessible locally.
 Screenshots of the application to demonstrate the user interface and system functionality.
 
 **User Dashboard** 
+<img width="1916" height="961" alt="Bg1" src="https://github.com/user-attachments/assets/db8908f8-a34f-43b1-9700-324d16d5e7f9" />
 <img width="1897" height="957" alt="Bg2" src="https://github.com/user-attachments/assets/6538b20a-4129-4df2-bb07-72075778426c" />
 
 **User Registration and Login Page**
