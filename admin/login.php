@@ -126,7 +126,7 @@ include '../includes/header.php';
 
         <div class="col-md-5">
 
-            <div class="card shadow-soft">
+            <div class="card shadow-soft auth-card">
 
                 <div class="card-body p-4 p-md-5">
 
