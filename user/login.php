@@ -94,85 +94,55 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 include '../includes/header.php';
 ?>
 
-<div class="container py-5">
-
+<div class="container">
     <div class="row justify-content-center">
-
         <div class="col-md-5">
-
-            <div class="card shadow-soft">
-
-                <div class="card-body p-4 p-md-5">
-
+            <div class="card shadow-soft auth-card">
+                <div class="card-body p-3 p-md-5">
                     <div class="eyebrow mb-3">
                         <span class="eyebrow-dot"></span>
                         Passenger Area
                     </div>
-
                     <h2>User Login</h2>
-
-                    <p class="text-muted mb-4">
+                    <p class="text-muted mb-3">
                         Login to book tickets and view your booking history.
                     </p>
-
                     <?php if (!empty($error)): ?>
-
                         <div class="alert alert-danger">
                             <?= e($error) ?>
                         </div>
-
                     <?php endif; ?>
-
                     <form method="POST" action="">
-
                         <div class="mb-3">
-
                             <label class="form-label">Email Address</label>
-
                             <input
                                 type="email"
                                 name="email"
                                 class="form-control"
                                 placeholder="Enter your email"
                                 value="<?= e($email) ?>"
-                                required
-                            >
-
+                                required>
                         </div>
-
-                        <div class="mb-4">
-
+                        <div class="mb-3">
                             <label class="form-label">Password</label>
-
                             <input
                                 type="password"
                                 name="password"
                                 class="form-control"
                                 placeholder="Enter your password"
-                                required
-                            >
-
+                                required>
                         </div>
-
                         <button type="submit" class="btn btn-primary w-100">
                             Login
                         </button>
-
                     </form>
-
-                    <p class="text-center mt-4 mb-0">
+                    <p class="text-center mt-3 mb-0">
                         Don't have an account?
                         <a href="register.php">Create account</a>
                     </p>
-
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
 </div>
-
 <?php include '../includes/footer.php'; ?>
