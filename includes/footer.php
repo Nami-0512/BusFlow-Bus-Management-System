@@ -14,7 +14,7 @@
         </div>
         <!-- Right Side -->
         <div class="col-md-4 text-md-end">
-            <small>PHP · MySQL · Bootstrap · JavaScript</small>
+            <small>PHP · MySQL · Css · Bootstrap · JavaScript</small>
         </div>
     </div>
 </div>
