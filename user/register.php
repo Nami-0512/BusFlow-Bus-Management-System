@@ -94,11 +94,11 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 include '../includes/header.php';
 ?>
 
-<div class="container py-5">
+<div class="container py-1">
     <div class="row justify-content-center">
         <div class="col-md-6">
-            <div class="card shadow-soft">
-                <div class="card-body p-4 p-md-5">
+            <div class="card shadow-soft auth-card">
+                <div class="card-body p-3 p-md-4">
                     <div class="eyebrow mb-3"><span class="eyebrow-dot"></span>New Passenger</div>
                     <h2>Create User Account</h2>
                     <p class="text-muted mb-4">Create an account to book tickets and manage your travel history.</p>
@@ -108,7 +108,7 @@ include '../includes/header.php';
                     <?php endif; ?>
 
                     <form method="POST" action="">
-                        <div class="mb-3">
+                        <div class="mb-2">
                             <label class="form-label">Full Name</label>
                             <input type="text" name="name" class="form-control" placeholder="Enter your full name" value="<?= e($name) ?>" required>
                             <?php if (isset($errors['name'])): ?>
@@ -116,7 +116,7 @@ include '../includes/header.php';
                             <?php endif; ?>
                         </div>
 
-                        <div class="mb-3">
+                        <div class="mb-2">
                             <label class="form-label">Email Address</label>
                             <input type="email" name="email" class="form-control" placeholder="Enter your email" value="<?= e($email) ?>" maxlength="254" required>
                             <?php if (isset($errors['email'])): ?>
@@ -124,7 +124,7 @@ include '../includes/header.php';
                             <?php endif; ?>
                         </div>
 
-                        <div class="mb-3">
+                        <div class="mb-2">
                             <label class="form-label">Phone Number</label>
                             <input type="tel" name="phone" class="form-control" placeholder="Enter 10-digit mobile number" value="<?= e($phone) ?>" maxlength="15" required>
                             <?php if (isset($errors['phone'])): ?>
@@ -132,7 +132,7 @@ include '../includes/header.php';
                             <?php endif; ?>
                         </div>
 
-                        <div class="mb-3">
+                        <div class="mb-2">
                             <label class="form-label">Password</label>
                             <input type="password" name="password" class="form-control" placeholder="Minimum 8 characters" minlength="8" required>
                             <?php if (isset($errors['password'])): ?>
@@ -140,7 +140,7 @@ include '../includes/header.php';
                             <?php endif; ?>
                         </div>
 
-                        <div class="mb-4">
+                        <div class="mb-3">
                             <label class="form-label">Confirm Password</label>
                             <input type="password" name="confirm_password" class="form-control" placeholder="Re-enter password" required>
                             <?php if (isset($errors['confirm_password'])): ?>
@@ -151,7 +151,7 @@ include '../includes/header.php';
                         <button type="submit" class="btn btn-primary w-100">Register</button>
                     </form>
 
-                    <p class="text-center mt-4 mb-0">Already have an account? <a href="login.php">Login here</a></p>
+                    <p class="text-center mt-2 mb-0">Already have an account? <a href="login.php">Login here</a></p>
                 </div>
             </div>
         </div>
