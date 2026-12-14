@@ -10,7 +10,7 @@ $assetPrefix = isset($assetPrefix) ? $assetPrefix : '';
   <title><?= e($title) ?></title>
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="<?= $assetPrefix ?>assets/css/style.css">
+  <link rel="stylesheet" href="<?= $assetPrefix ?>assets/css/style.css?v=2">
 </head>
 
 <body>
